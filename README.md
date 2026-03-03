@@ -23,6 +23,30 @@ npm run build
 npm start -- [command] [options]
 ```
 
+### Using npm link for Local Development
+
+For local testing and development, you can use `npm link` to install the CLI globally on your machine:
+
+```bash
+npm install
+npm run build
+npm link
+```
+
+After linking, you can run the command directly from anywhere:
+
+```bash
+mycli greet [name]
+mycli calc [expression]
+mycli weather [city]
+```
+
+To unlink the package later:
+
+```bash
+npm unlink -g mycli
+```
+
 ## Usage
 
 ```bash
